@@ -23,6 +23,9 @@ stripAnsi('\u001B]8;;https://github.com\u0007Click\u001B]8;;\u0007');
 //=> 'Click'
 ```
 
+> [!NOTE]
+> This package is for removing formatting from text. It is not a security sanitizer. To print untrusted input safely to a terminal, remove all control characters instead.
+
 ## Related
 
 - [strip-ansi-cli](https://github.com/chalk/strip-ansi-cli) - CLI for this module
